@@ -3,9 +3,6 @@ I love how cloud and Machines works...
 
 To see what am I doing, stay tuned with me!!
 
-Also,
-
-To reach me, mail me at **aryan_bais@yahoo.com**
 
 <!--
 **Aryannsingh12/Aryannsingh12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
